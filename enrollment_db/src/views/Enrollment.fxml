@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.EnrollmentController"
+            prefWidth="820" prefHeight="620"
+            stylesheets="@../styles/style.css">
+
+    <!-- ══ HEADER ══════════════════════════════════════════════════════ -->
+    <top>
+        <Label text="Student Course Enrollment System"
+               maxWidth="Infinity"
+               alignment="CENTER"
+               styleClass="header-label">
+            <BorderPane.margin><Insets/></BorderPane.margin>
+        </Label>
+    </top>
+
+    <!-- ══ MAIN CONTENT ════════════════════════════════════════════════ -->
+    <center>
+        <VBox spacing="18" styleClass="main-container">
+            <padding><Insets top="22" right="30" bottom="22" left="30"/></padding>
+
+            <!-- ── Form Card ─────────────────────────────────────────── -->
+            <VBox styleClass="form-card" spacing="14">
+                <padding><Insets top="16" right="20" bottom="16" left="20"/></padding>
+
+                <Label text="Enrollment Details" styleClass="section-title"/>
+
+                <GridPane hgap="14" vgap="12">
+
+                    <Label text="Student ID :" GridPane.rowIndex="0" GridPane.columnIndex="0"
+                           styleClass="form-label"/>
+                    <TextField fx:id="studentIdField" promptText="e.g.  S001"
+                               prefWidth="220"
+                               GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                    <Label text="Course ID :" GridPane.rowIndex="1" GridPane.columnIndex="0"
+                           styleClass="form-label"/>
+                    <TextField fx:id="courseIdField" promptText="e.g.  CS101"
+                               prefWidth="220"
+                               GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                    <Label text="Enrollment Date :" GridPane.rowIndex="2" GridPane.columnIndex="0"
+                           styleClass="form-label"/>
+                    <DatePicker fx:id="enrollmentDatePicker"
+                                prefWidth="220"
+                                GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                </GridPane>
+
+                <!-- Buttons -->
+                <HBox spacing="10">
+                    <Button text="Add"    onAction="#handleAdd"    styleClass="btn-add"/>
+                    <Button text="Update" onAction="#handleUpdate" styleClass="btn-update"/>
+                    <Button text="Delete" onAction="#handleDelete" styleClass="btn-delete"/>
+                    <Button text="Clear"  onAction="#handleClear"  styleClass="btn-clear"/>
+                </HBox>
+            </VBox>
+
+            <!-- ── Table ─────────────────────────────────────────────── -->
+            <VBox spacing="8" VBox.vgrow="ALWAYS">
+                <Label text="All Enrollments" styleClass="section-title"/>
+
+                <TableView fx:id="enrollmentTable" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="idCol"        text="ID"              prefWidth="90"/>
+                        <TableColumn fx:id="studentIdCol" text="Student ID"      prefWidth="180"/>
+                        <TableColumn fx:id="courseIdCol"  text="Course ID"       prefWidth="180"/>
+                        <TableColumn fx:id="dateCol"      text="Enrollment Date" prefWidth="200"/>
+                    </columns>
+                    <placeholder>
+                        <Label text="No enrollments yet." style="-fx-text-fill: #aaaaaa;"/>
+                    </placeholder>
+                </TableView>
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

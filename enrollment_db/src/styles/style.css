@@ -1,0 +1,141 @@
+/* ═══════════════════════════════════════════
+   Student Enrollment System  –  style.css
+   ═══════════════════════════════════════════ */
+
+/* ── Root ────────────────────────────────── */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-background-color: #f0f2f5;
+}
+
+/* ── Header ──────────────────────────────── */
+.header-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: #1a3c5e;
+    -fx-padding: 16px 0px;
+    -fx-alignment: CENTER;
+}
+
+/* ── Main Container ──────────────────────── */
+.main-container {
+    -fx-background-color: #f0f2f5;
+}
+
+/* ── Form Card ───────────────────────────── */
+.form-card {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 12, 0, 0, 3);
+}
+
+/* ── Section Title ───────────────────────── */
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a3c5e;
+}
+
+/* ── Form Labels ─────────────────────────── */
+.form-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #444444;
+}
+
+/* ── Text Fields & DatePicker ────────────── */
+.text-field {
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-color: #cccccc;
+    -fx-border-width: 1px;
+    -fx-padding: 6px 10px;
+}
+.text-field:focused {
+    -fx-border-color: #1a3c5e;
+}
+
+/* ── Buttons ─────────────────────────────── */
+.btn-add {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 22px;
+    -fx-cursor: hand;
+}
+.btn-add:hover {
+    -fx-background-color: #1e8449;
+}
+
+.btn-update {
+    -fx-background-color: #2980b9;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 22px;
+    -fx-cursor: hand;
+}
+.btn-update:hover {
+    -fx-background-color: #1f618d;
+}
+
+.btn-delete {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 22px;
+    -fx-cursor: hand;
+}
+.btn-delete:hover {
+    -fx-background-color: #c0392b;
+}
+
+.btn-clear {
+    -fx-background-color: #7f8c8d;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 22px;
+    -fx-cursor: hand;
+}
+.btn-clear:hover {
+    -fx-background-color: #616a6b;
+}
+
+/* ── Table ───────────────────────────────── */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #1a3c5e;
+    -fx-background-radius: 6px 6px 0 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell:odd  {
+    -fx-background-color: #f9fbfc;
+}
+.table-row-cell:even {
+    -fx-background-color: white;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #d6eaf8;
+}
+.table-row-cell:selected .text {
+    -fx-fill: #1a3c5e;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #eaf4fb;
+}
